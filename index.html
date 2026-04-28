@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>El Mirador</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+    <h1>El MIRADOR</h1>
+    <nav>
+    <a href="#reservas">Reservar</a>
+    <a href="#tu-hotel">Tu Hotel</a>
+    <a href="#galeria">Galería</a>
+    <a href="#ubicacion">Ubicación</a>
+    </nav>
+</header>
+
+<div class="container" style="max-width:1200px; margin:auto;">
+
+    <section id="reservas">
+        <h2>Reserva tu estancia</h2>
+        <div class="card">
+
+            <form id="res-form">
+                <label>Nombre</label>
+                <input type="text" id="nombre" required>
+
+                <label>Habitación</label>
+                <select id="tipo">
+                    <option>Individual - $50.000</option>
+                    <option>Doble - $85.000</option>
+                    <option>Triple - $100.000</option>
+                    <option>Superior - $140.000</option>
+                    <option>Deluxe - $180.000</option>
+                    <option>Ejecutiva - $210.000</option>
+                    <option>Suite Estándar - $240.000</option>
+                    <option>Suite Ejecutiva - $280.000</option>
+                    <option>Penthouse - $340.000</option>
+                    <option>Villa Privada - $450.000</option>
+                </select>
+
+                <label>Fecha de entrada</label>
+                <input type="date" id="entrada" required>
+
+                <label>Fecha de salida</label>
+                <input type="date" id="salida" required>
+
+                <button type="submit">Reservar</button>
+            </form>
+
+        </div>
+    </section>
+
+    <section id="tu-hotel">
+
+        <section id="habitaciones">
+            <h2>𝙃𝙖𝙗𝙞𝙩𝙖𝙘𝙞𝙤𝙣𝙚𝙨</h2>
+
+            <div class="grid-habitaciones">
+                <div class="habitacion"><h3>Individual</h3></div>
+                <div class="habitacion"><h3>Doble</h3></div>
+                <div class="habitacion"><h3>Triple</h3></div>
+                <div class="habitacion"><h3>Superior</h3></div>
+                <div class="habitacion"><h3>Deluxe</h3></div>
+                <div class="habitacion"><h3>Suite estándar</h3></div>
+                <div class="habitacion"><h3>Suite ejecutiva</h3></div>
+                <div class="habitacion"><h3>Penthouse</h3></div>
+                <div class="habitacion"><h3>Villa privada</h3></div>
+            </div>
+        </section>
+
+        <br>
+
+        <h2>𝙏𝙪 𝙝𝙤𝙩𝙚𝙡 𝙀𝙡 𝙈𝙞𝙧𝙖𝙙𝙤𝙧</h2>
+        <div class="flex" style="display:flex; gap:20px; align-items:center; flex-wrap:wrap;">
+            
+            <div style="flex:1; min-width:300px;">
+                <h2>
+                𝙀𝙣 𝙚𝙡 𝙘𝙤𝙧𝙖𝙯ó𝙣 𝙙𝙚 𝙑𝙖𝙡𝙡𝙚𝙙𝙪𝙥𝙖𝙧, 𝙣𝙖𝙘𝙚 𝙪𝙣 𝙧𝙚𝙛𝙪𝙜𝙞𝙤 𝙙𝙞𝙨𝙚ñ𝙖𝙙𝙤 𝙥𝙖𝙧𝙖 𝙦𝙪𝙞𝙚𝙣𝙚𝙨 𝙗𝙪𝙨𝙘𝙖𝙣 𝙖𝙡𝙜𝙤 𝙢á𝙨 𝙦𝙪𝙚 𝙪𝙣 𝙨𝙞𝙢𝙥𝙡𝙚 𝙖𝙡𝙤𝙟𝙖𝙢𝙞𝙚𝙣𝙩𝙤. El Mirador no es solo un hotel; es el resultado de un sueño compartido por tres mentes creativas del SENA...
+                </h2>
+            </div>
+
+            <img src="hotel.png" alt="Hotel" style="width:100%; max-width:500px; border-radius:10px;">
+        </div>
+    </section>
+
+    <section id="galeria">
+        <h2>Galería</h2>
+        <div class="grid">
+            <img src="H-triple.jpg">
+            <img src="H-Superior.jpg">
+            <img src="H-estandar.jpg">
+            <img src="H-S-ejecutiva.jpg">
+            <img src="H-S-penthouse.jpg">
+        </div>
+    </section>
+
+</div>
+
+<section id="ubicacion">
+    <h2>Ubicación</h2>
+
+    <div class="card flex" style="margin-bottom:20px; display:flex; gap:20px; flex-wrap:wrap; max-width:1200px; margin:auto;">
+        
+        <div class="info-ubicacion" style="flex:1; min-width:300px;">
+            <h3>Puedes encontrarnos en:</h3>
+            <p>Estamos ubicados en la vía de valledupar - la paz, cerca de el aereopuerto Alfonso López y a unos pocos kilómetros de los sitios turísticos como: La plaza alfonso lópez y el parque de la leyenda vallenata </p>
+            <br>
+            <p><strong>Dirección:</strong> Kilómetro 7, vía Valledupar - La Paz </p>
+            <p><strong>Puntos de interés cercanos:</strong> Aereopuerto Alfonso López </p>
+        </div>
+        
+        <div class="mapa" style="flex:1.5; min-width:300px;">
+            <iframe 
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d7848.159124748734!2d-73.24751169311989!3d10.415255686563468!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8e8aba4f9667eab3%3A0x3dcb64778485bc54!2sSENA%20CBC%20(Centro%20Biotecnologico%20del%20Caribe)!5e0!3m2!1ses-419!2sco!4v1776749757914!5m2!1ses-419!2sco"
+                style="width:100%; height:300px; border:0; border-radius:10px;"
+                loading="lazy">
+            </iframe>
+        </div>
+    </div>
+
+    <!-- 🔥 BLOQUE ARREGLADO (más ancho) -->
+    <div class="distancias" style="display:flex; gap:50px; background:#f4f4f4; padding:40px; border-radius:10px; max-width:1200px; margin:40px auto; flex-wrap:wrap;">
+        
+        <div class="columna-distancia" style="flex:1; min-width:280px;">
+            <h3>Desde los aeropuertos</h3>
+            <div style="display:flex; justify-content:space-between;">
+                <span>✈️ Valledupar, Colombia</span>
+                <span>3 km</span>
+            </div>
+            <hr>
+            <p><strong>Traslado desde y hacia el aeropuerto</strong></p>
+            <p>✕ No disponible</p>
+        </div>
+
+        <div class="columna-distancia" style="flex:1; min-width:280px;">
+            <h3>Puntos de interés</h3>
+            <div style="display:flex; justify-content:space-between;">
+                <span>La Pedregosa</span>
+                <span>12.7 km</span>
+            </div>
+            <div style="display:flex; justify-content:space-between;">
+                <span>Plaza Alfonso López</span>
+                <span>9 km</span>
+            </div>
+            <div style="display:flex; justify-content:space-between;">
+                <span>Rio Hurtado</span>
+                <span>11.8 km</span>
+            </div>
+            <div style="display:flex; justify-content:space-between;">
+                <span>Parque de la Leyenda Vallenata</span>
+                <span>12 km</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 Hotel El Mirador</p>
+    <p>Contacto: elmirador@gmail.com | 318 3854470</p>
+</footer>
+
+<script>
+document.getElementById("res-form").addEventListener("submit", function(e) {
+    e.preventDefault();
+
+    let nombre = document.getElementById("nombre").value;
+    let habitacion = document.getElementById("tipo").value;
+    let entrada = document.getElementById("entrada").value;
+    let salida = document.getElementById("salida").value;
+
+    if (!nombre || !entrada || !salida) {
+        alert("Por favor completa todos los campos");
+        return;
+    }
+
+    let mensaje = `Hola, quiero reservar en El Mirador:
+
+Nombre: ${nombre}
+Habitación: ${habitacion}
+Entrada: ${entrada}
+Salida: ${salida}`;
+
+    let telefono = "573183854470";
+
+    let url = `https://wa.me/${telefono}?text=${encodeURIComponent(mensaje)}`;
+
+    window.open(url, "_blank");
+});
+</script>
+
+</body>
+</html>
